@@ -1,0 +1,12 @@
+Images: 
+- use exiftool image.png 
+- use strings image.png 
+
+ZIP folder: 
+- unzip folder.zip 
+
+.txt file 
+- Read only ( cat file.txt ) 
+- Read and Edit ( nano file.txt ) 
+
+
